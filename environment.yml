@@ -1,0 +1,32 @@
+name: breast-cancer-env
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.8
+  - pip
+  - pip:
+    - torch
+    - torchvision
+    - torchaudio
+    - onnx
+    - wandb
+    - onnxruntime
+    - ipykernel
+    - tensorflow
+    - keras
+    - kagglehub
+    - glob2
+    - numpy
+    - pandas
+    - matplotlib
+    - seaborn
+    - opencv-python
+    - scikit-learn
+    - pillow
+    - tqdm
+    - tensorboard
+    - protobuf
+
+
