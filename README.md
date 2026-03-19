@@ -4,7 +4,7 @@
 This project implements CNN models (PyTorch and Keras) to classify breast cancer images from histopathology slides.
 We aim to create various models that accurately classify these breast cancer images, and gain a deep understanding of our models and of our dataset by testing these models in different conditions, trying different datasets and making a thorough evaluation of every tool used.
 ## Dataset
-Dataset Name: Breast Histopathology Images
+Dataset Name: Breast Histopathology Images 
 Source: Kaggle
 [Kaggle - Breast Histopathology Images](https://www.kaggle.com/datasets/paultimothymooney/breast-histopathology-images)
 
